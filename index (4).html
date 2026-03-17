@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devcation | Hack 'N' Solve</title>
+    <!-- Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+    <!-- Phosphor Icons for modern iconography -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+<body>
+    <!-- Abstract Background Elements -->
+    <div class="bg-orb orb-1"></div>
+    <div class="bg-orb orb-2"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <i class="ph-fill ph-code"></i>
+                Devcation<span class="text-gradient">.</span>
+            </a>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#timeline">Timeline</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <a href="https://unstop.com/hackathons/devcation-hack-n-solve-iit-delhi-1659241" target="_blank" class="btn btn-primary btn-sm">Register Now</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="container hero-content-split">
+                <!-- Left: Text -->
+                <div class="hero-text-content">
+                    <div class="badge fade-in">
+                        <span class="pulse-dot"></span> Registration Open on Unstop
+                    </div>
+                    <h1 class="hero-title fade-in delay-1">
+                        Hack <span class="text-gradient">&amp;</span> Solve.<br>
+                        IIT Delhi '25.
+                    </h1>
+                    <p class="hero-subtitle fade-in delay-2">
+                        Join Devcation Hack 'N' Solve at IIT Delhi! A premier hackathon organized by GDG IGDTUW in collaboration with GDG IIT Delhi where developers, designers, and innovators unite to solve real-world problems.
+                    </p>
+                    <div class="hero-actions fade-in delay-3">
+                        <a href="https://unstop.com/hackathons/devcation-hack-n-solve-iit-delhi-1659241" target="_blank" class="btn btn-primary btn-lg">Apply on Unstop</a>
+                        <a href="#timeline" class="btn btn-secondary btn-lg">View Timeline</a>
+                    </div>
+                    
+                    <!-- Live Countdown Timer -->
+                    <div class="countdown-wrapper glass-panel fade-in delay-4">
+                        <p class="countdown-label">Registration is live</p>
+                        <div class="countdown" id="countdown">
+                            <div class="time-block">
+                                <span class="time-value" id="days">00</span>
+                                <span class="time-unit">Days</span>
+                            </div>
+                            <div class="colon">:</div>
+                            <div class="time-block">
+                                <span class="time-value" id="hours">00</span>
+                                <span class="time-unit">Hours</span>
+                            </div>
+                            <div class="colon">:</div>
+                            <div class="time-block">
+                                <span class="time-value" id="minutes">00</span>
+                                <span class="time-unit">Mins</span>
+                            </div>
+                            <div class="colon">:</div>
+                            <div class="time-block">
+                                <span class="time-value" id="seconds">00</span>
+                                <span class="time-unit">Secs</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Right: Image -->
+                <div class="hero-image-content fade-in delay-2">
+                    <!-- Glass effect behind the image -->
+                    <div class="hero-image-glow"></div>
+                    <img src="./hero-deer.png" alt="Devcation Hero image" class="hero-deer-img" />
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats / Overview -->
+        <section class="stats" id="about">
+            <div class="container stats-grid">
+                <div class="stat-card glass-panel fade-up">
+                    <i class="ph-duotone ph-currency-inr stat-icon"></i>
+                    <h3 class="stat-value">₹1,00,000+</h3>
+                    <p class="stat-label">Prize Pool</p>
+                </div>
+                <div class="stat-card glass-panel fade-up delay-1">
+                    <i class="ph-duotone ph-map-pin stat-icon"></i>
+                    <h3 class="stat-value">IIT Delhi</h3>
+                    <p class="stat-label">In-person Finale</p>
+                </div>
+                <div class="stat-card glass-panel fade-up delay-2">
+                    <i class="ph-duotone ph-users-three stat-icon"></i>
+                    <h3 class="stat-value">1 - 4</h3>
+                    <p class="stat-label">Team Members</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive Timeline -->
+        <section class="timeline-section" id="timeline">
+            <div class="container">
+                <h2 class="section-title fade-up">The <span class="text-gradient">Journey</span></h2>
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="timeline-date">Phase 1</span>
+                            <h3>Registration Opens</h3>
+                            <p>Form your teams of 1-4 members and register on Unstop to secure your spot in Devcation Hack 'N' Solve.</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="timeline-date">Phase 2</span>
+                            <h3>Idea Submission</h3>
+                            <p>Submit a concise presentation summarizing your project idea, the specific problem statement it solves, and your technical approach.</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="timeline-date">Phase 3</span>
+                            <h3>Shortlisting Announcement</h3>
+                            <p>Top teams will be evaluated based on the feasibility, innovation, and impact of their submission and get invited to the offline hackathon.</p>
+                        </div>
+                    </div>
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content glass-panel">
+                            <span class="timeline-date">Phase 4</span>
+                            <h3>Offline Hackathon Finale</h3>
+                            <p>Shortlisted teams will arrive at the prestigious IIT Delhi campus for an intense coding sprint. Present your working prototypes to industry judges to win from the ₹1,00,000+ prize pool!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Idea Generator -->
+        <section class="idea-generator" id="ideas">
+            <div class="container text-center">
+                <h2 class="section-title fade-up">Stuck on an <span class="text-gradient">Idea?</span></h2>
+                <p class="section-subtitle fade-up delay-1">Spin the slot machine for instant project inspiration!</p>
+                
+                <div class="slot-machine glass-panel fade-up delay-2">
+                    <div class="slots-container">
+                        <div class="slot">
+                            <div class="slot-wheel" id="slot-domain">Domain</div>
+                        </div>
+                        <div class="slot-plus">+</div>
+                        <div class="slot">
+                            <div class="slot-wheel" id="slot-tech">Tech</div>
+                        </div>
+                        <div class="slot-plus">+</div>
+                        <div class="slot">
+                            <div class="slot-wheel" id="slot-problem">Problem</div>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-lg spin-btn" id="spin-btn">
+                        <i class="ph-bold ph-arrows-clockwise"></i> Spin for Idea
+                    </button>
+                    <div class="idea-result" id="idea-result"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interactive FAQ -->
+        <section class="faq-section" id="faq">
+            <div class="container">
+                <h2 class="section-title fade-up">Got <span class="text-gradient">Questions?</span></h2>
+                <div class="faq-grid">
+                    <div class="faq-item glass-panel fade-up">
+                        <button class="faq-question">
+                            <span>Who can participate?</span>
+                            <i class="ph ph-caret-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Devcation is open to all university and college students. Whether you are a beginner looking to learn or a seasoned pro looking to win, you are welcome to apply!</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-panel fade-up delay-1">
+                        <button class="faq-question">
+                            <span>What is the permitted team size?</span>
+                            <i class="ph ph-caret-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>You can participate solo or form a team of up to 4 members. We highly encourage diverse teams containing both developers and designers.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-panel fade-up delay-2">
+                        <button class="faq-question">
+                            <span>Is there any registration fee?</span>
+                            <i class="ph ph-caret-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Absolutely not! The application process is completely free via Unstop. Shortlisted teams will be invited to the offline hackathon finale at zero cost.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-panel fade-up delay-3">
+                        <button class="faq-question">
+                            <span>Where is the offline finale held?</span>
+                            <i class="ph ph-caret-down faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>The grand finale of the hackathon will take place at the IIT Delhi campus, organized in collaboration with GDG IGDTUW and GDG IIT Delhi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <i class="ph-fill ph-code"></i>
+                    Devcation<span class="text-gradient">.</span>
+                </a>
+                <p>Designed for the builders of tomorrow. Organized by GDG IGDTUW & GDG IIT Delhi.</p>
+            </div>
+            <div class="footer-links">
+                <a href="https://unstop.com/hackathons/devcation-hack-n-solve-iit-delhi-1659241" target="_blank">Unstop Page</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Devcation Hackathon. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="./main.js"></script>
+</body>
+</html>
